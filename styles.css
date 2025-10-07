@@ -1,0 +1,351 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: #222;
+}
+
+header .logo h1 {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: #f39c12;
+}
+
+.navbar input {
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #444;
+    background-color: #222;
+    color: white;
+}
+
+/* Ensure section takes full width */
+section.main-banner {
+    padding: 0;
+    margin: 0;
+    height: 700px;
+}
+
+/* Make swiper fill the section */
+.swiper.main-swiper {
+    width: 100%;
+    height: 700px;
+}
+
+/* Each slide background */
+.swiper-slide {
+    background-size: contain;
+    background-position: center;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    padding: 50px;
+    background-repeat: no-repeat;
+}
+
+/* Movie details styling */
+.movie-details {
+    color: white;
+    max-width: 500px;
+    background: rgba(0, 0, 0, 0.1);
+    padding: 50px;
+    border-radius: 10px;
+
+}
+
+/* Button styles */
+.movie-details .btn {
+    background-color: #f39c12;
+    padding: 10px 40px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+    color: white;
+}
+
+.movie-details .btn:hover {
+    background-color: #e67e22;
+}
+
+.movie-details h2 {
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.movie-details p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+
+
+.movie-details1 {
+    color: white;
+    max-width: 500px;
+    background: rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin-left: 10%;
+    border-radius: 10px;
+
+}
+
+.movie-details1 .btn {
+    background-color: #f39c12;
+    padding: 10px 40px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+    color: white;
+}
+
+.movie-details1 .btn:hover {
+    background-color: #e67e22;
+}
+
+.movie-details1 h2 {
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.movie-details1 p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+
+
+
+.movie-details2 {
+    color: white;
+    max-width: 100%;
+    background: rgba(0, 0, 0, 0.1);
+    padding: 0;
+    margin: 2%;
+    border-radius: 10px;
+
+}
+
+
+
+
+
+.movie-cards {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+}
+
+.movie-card {
+    background-color: #333;
+    padding: 20px;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.movie-card:hover {
+    transform: translateY(-10px);
+}
+
+.movie-card img {
+    width: 200px;
+    height: auto;
+    border-radius: 5px;
+}
+
+.movie-card .movie-info {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.movie-card .btn {
+    background-color: #f39c12;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    border-radius:0.1cm ;
+}
+
+.movie-card .btn:hover {
+    background-color: #e67e22;
+}
+
+.premiere .btn {
+    background-color: #269956;
+}
+
+.exclusive .btn {
+    background-color: #ffd000;
+}
+
+.movie-details1{
+    float: left;
+    padding:0;
+    margin: left 0;
+}
+
+footer {
+    background-color: #222;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+
+
+footer .footer-links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+footer .footer-links a:hover {
+    color: #f39c12;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* .movie-details {
+    float: right;
+    margin-right: 40px;
+    margin-top: 43%; 
+    padding-left: 72%;
+}
+
+.movie-details .btn {
+    background-color: #f39c12;
+    padding: 10px 120px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.movie-details h2 {
+    
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.movie-details p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+
+
+.movie-details .btn:hover {
+    background-color: #e67e22;
+} */ 
+
+
+
+
+
+
+
+
+
+
+
+/* 
+.main-banner {
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+  
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    width: 100px;
+    background-repeat: no-repeat;
+}
+
+ 
+
+.banner-image img {
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+}
+
+section {
+    padding: 50px 20px;
+}
+
+.movie-banner {
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+    
+    background-size: contain;
+    background-position: center;
+    height: 500px;
+    width: 100px;
+    background-repeat: no-repeat;
+    
+}
+
+
+h3 {
+    font-size: 30px;
+    margin-bottom: 20px;
+} */
